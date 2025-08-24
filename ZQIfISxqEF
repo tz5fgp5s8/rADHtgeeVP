@@ -1,0 +1,17 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+selected_color = random.choice(colors)
+print(f'The randomly selected color is: {selected_color}')
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(numbers)
+print(f'The shuffled numbers are: {numbers}')
+
+dice_roll = random.randint(1, 6)
+print(f'The result of the dice roll is: {dice_roll}')
+
+coin_flip = random.choice(['Heads', 'Tails'])
+print(f'The result of the coin flip is: {coin_flip}')
+```
